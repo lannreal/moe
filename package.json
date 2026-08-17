@@ -1,0 +1,14 @@
+{
+  "name": "paimon-scraper-api",
+  "version": "1.0.0",
+  "description": "Lightweight Paimon.moe Genshin Impact Scraper, CLI & REST API by Lann",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js --serve",
+    "serve": "node index.js --serve",
+    "scrape": "node index.js",
+    "scrape:all": "node index.js --all"
+  },
+  "author": "Lann",
+  "license": "MIT"
+}
